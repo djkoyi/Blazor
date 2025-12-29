@@ -1,0 +1,33 @@
+﻿@inherits LayoutComponentBase
+
+<PageTitle>BlazorApp_Almacen_Denit</PageTitle>
+
+<div class="page">
+    <button @onclick="ToggleSidebar" class="btn btn-primary btn-toggle-sidebar">≡ </button>
+    
+    <div class="sidebar @sidebarClass">
+        <NavMenu />
+    </div>
+
+    <main>
+        <div class="top-row px-4">
+            <a href="https://docs.microsoft.com/aspnet/" target="_blank">About</a>
+            <UserDropdown />
+        </div>
+
+        <article class="content px-4">
+            @Body
+        </article>
+    </main>
+</div>
+
+@code {
+    private bool isSidebarVisible = true;
+
+    private string sidebarClass => isSidebarVisible ? "d-block" : "d-none";
+
+    private void ToggleSidebar()
+    {
+        isSidebarVisible = !isSidebarVisible;
+    }
+}

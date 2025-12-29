@@ -1,0 +1,19 @@
+﻿@code {
+    // Aquí puedes poner tu lógica de C# si es necesario
+    // Por ejemplo, obtener el nombre del usuario actual
+    string userName = "Nombre del usuario";
+}
+
+
+
+<!-- Botón para desplegar el menú -->
+<button class="btn btn-custom dropdown-toggle" type="button" id="userDropdown" data-bs-toggle="dropdown" aria-expanded="false">
+    @userName
+</button>
+
+<!-- Menú desplegable -->
+<ul class="dropdown-menu dropdown-menu-end" aria-labelledby="userDropdown">
+    <li><a class="dropdown-item" href="#">Mi Nombre</a></li>
+    <li><hr class="dropdown-divider"></li>
+    <li><a class="dropdown-item" href="#">Cerrar Sesión</a></li>
+</ul>
